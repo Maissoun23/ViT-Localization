@@ -16,11 +16,7 @@ The models are built upon the pretrained **DINOv2 ViT-S/14** backbone.
 
 Experiments are designed for the **UAVLoc-M3** dataset, which provides UAV imagery and geospatial information.
 
-The notebook supports the following sequences:
-
-- AnYangRiver
-- CuiJiaQiao
-
+The code has been tested on the AnYangRiver region, and the same implementation can be applied to the Chongmingdao and CuiJiaQiao regions
 The multimodal configuration uses three input modalities:
 
 - UAV RGB images
