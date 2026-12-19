@@ -114,12 +114,3 @@ The framework evaluates localization performance using position and orientation 
 This implementation supports the research work entitled:
 
 **"ViT-OutdoorLoc: A Multi-Scale and Multi-Modal Vision Transformer Framework for UAV Localization in Outdoor Environments."**
-
-The paper was accepted at **ICARA 2027**.
-
-## Author
-
-**Maissa Wahbi**
-
-Master's Research Student in Microelectronics and Instrumentation  
-ISIMM – University of Monastir, Tunisia
